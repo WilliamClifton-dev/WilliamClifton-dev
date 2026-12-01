@@ -14,7 +14,7 @@
 
 ## 重点项目
 
-- **[AgentLoom](https://github.com/WilliamClifton-dev/AgentLoom)** — Agent 工具调用治理原型（黑客松/开源竞赛项目）。围绕调用身份、短时单次授权、防重放、参数约束、人工审批、隔离执行与可回放证据定义问题和方案。本人主导项目方向、需求与方案推进，代码由 AI 辅助实现。可查看[项目速览](https://github.com/WilliamClifton-dev/AgentLoom/blob/main/docs/portfolio-brief.zh-CN.md)和[公开 Demo](https://github.com/WilliamClifton-dev/AgentLoom/blob/main/docs/demo.html)。
+- **[AgentLoom](https://github.com/WilliamClifton-dev/AgentLoom)** — Agent 工具调用治理原型（黑客松项目）。围绕调用身份、短时单次授权、防重放、参数约束、人工审批、隔离执行与可回放证据定义问题和方案。本人主导项目方向、需求与方案推进，代码由 AI 辅助实现。可查看[项目速览](https://github.com/WilliamClifton-dev/AgentLoom/blob/main/docs/portfolio-brief.zh-CN.md)和[公开 Demo](https://github.com/WilliamClifton-dev/AgentLoom/blob/main/docs/demo.html)。
 
 - **[HBTI Coach](https://github.com/WilliamClifton-dev/java-ai-langchain4j)** — 本人提出的 AI 体重管理产品项目。围绕探索性行为倾向评估、计划、每日记录、每周复盘与受限 AI 教练对话组织用户流程。本人主导产品方向、需求和方案迭代，代码由 AI 辅助实现。当前 React Web 端逐餐记录闭环已完成；微信小程序端完成了技术方案审计，尚未开始小程序编码。
 
