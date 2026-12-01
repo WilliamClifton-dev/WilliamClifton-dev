@@ -1,45 +1,55 @@
 # William Clifton
 
-**AI 后端工程师 · AI 应用方向 · 健康 + AI 复合背景**
+**AI 应用产品与方案实践 · Agent 工作流 · 医疗健康信息化**
 
 ---
 
 ## 我是谁
 
-专注 AI 应用后端与多 Agent 系统的工程化。使用 AI Coding 协作完成两个开源项目，负责需求拆解、架构决策、测试验收与工程文档——
+温州医科大学 **信息管理与信息系统** 专业本科生，预计 2028 年毕业。关注 AI 在医疗健康与效率场景中的应用，偏向产品与方案工作：问题定义、需求拆解、工作流与功能设计、方案取舍，以及借助 AI 推进原型迭代。
 
-- **[HBTI Coach](https://github.com/WilliamClifton-dev/java-ai-langchain4j)** —— Spring Boot + LangChain4j 体重管理 AI 教练后端原型。把 AI 系统拆成"确定性服务 + 6 个服务器授权工具 + LLM 对话"三层架构；16 个 ADR；后端、前端质量门禁与 Compose runtime smoke 均通过。
-- **[AgentLoom](https://github.com/WilliamClifton-dev/AgentLoom)** —— Agent Tool Policy Gateway，HMAC 签名授权 + 不可变 Docker 沙箱 + 可回放证据，380 项测试 + 6 项多 Agent 端到端任务全过；获 GoAI 智能体竞赛 1000+ 队伍前 300。
-
----
-
-## 我擅长什么
-
-- **AI 后端**：Spring Boot / FastAPI / LangChain4j / MySQL / Redis / Docker / k6
-- **AI 系统设计**：ADR 架构决策记录、确定性服务 vs LLM 边界、HMAC 授权、防重放 nonce、不可变沙箱、可回放证据
-- **工程硬化**：契约测试（Pydantic / Bean Validation）、CI 门禁、可观测性、备份恢复与回滚演练
-- **AI Coding 协作开发**：使用 Claude / GPT 等 LLM 协作完成项目，负责需求拆解、ADR 决策、代码审阅与工程验收
-- **跨域**：医疗信息化（HIS / 医院业务流程 / 健康 AI 落地）
+**项目协作方式说明：** 我负责项目方向、问题定义、需求与关键方案决策，并推动迭代；代码实现由 AI Coding 辅助完成。项目采用的技术栈不等于个人已具备对应技术的独立开发熟练度。
 
 ---
 
-## 副业 / 探索项目
+## 重点项目
 
-- **[kimi-gui](https://github.com/WilliamClifton-dev/kimi-gui)** —— 面向中文新手的 Kimi Code 桌面工作台（Electron + React + TypeScript）
-- **[hbti-prototype](https://github.com/WilliamClifton-dev/hbti-prototype)** —— 代谢分型健康管理原型（JavaScript）
+- **[AgentLoom](https://github.com/WilliamClifton-dev/AgentLoom)** — Agent 工具调用治理原型（黑客松/开源竞赛项目）。围绕调用身份、短时单次授权、防重放、参数约束、人工审批、隔离执行与可回放证据定义问题和方案。本人主导项目方向、需求与方案推进，代码由 AI 辅助实现。可查看[项目速览](https://github.com/WilliamClifton-dev/AgentLoom/blob/main/docs/portfolio-brief.zh-CN.md)和[公开 Demo](https://github.com/WilliamClifton-dev/AgentLoom/blob/main/docs/demo.html)。
+
+- **[HBTI Coach](https://github.com/WilliamClifton-dev/java-ai-langchain4j)** — 本人提出的 AI 体重管理产品项目。围绕探索性行为倾向评估、计划、每日记录、每周复盘与受限 AI 教练对话组织用户流程。本人主导产品方向、需求和方案迭代，代码由 AI 辅助实现。当前 React Web 端逐餐记录闭环已完成；微信小程序端完成了技术方案审计，尚未开始小程序编码。
+
+- **[Kimi GUI](https://github.com/WilliamClifton-dev/kimi-gui)** — 面向中文新手的 Kimi Code 桌面工作流实验。完成 MVP 与发布流程，并根据官方产品能力和现有工具的差异分析，决定暂停新增功能，保留验证结果与产品决策记录。
+
+- **[HBTI Prototype](https://github.com/WilliamClifton-dev/hbti-prototype)** — 面向体重管理场景的探索性健康行为倾向问卷原型，包含 16 道题、4 个维度和结果卡。它不是医学诊断工具，当前规则也尚未完成心理测量学或临床验证。
+
+---
+
+## 竞赛项目与团队成果
+
+**“肌”因守护者——智慧康养下的肌少症筛查与健康管理平台** 是老师提供的比赛项目。本人主要负责项目方案、项目书、PPT 与竞赛材料策划；不将项目整体代码或模型训练表述为个人独立开发成果。
+
+已核验的团队奖项：
+
+- 2025 浙江省第十九届“挑战杯”大学生课外学术科技作品竞赛“人工智能+”专项赛银奖。
+- 2025 年第二十届浙江省大学生电子商务竞赛浙江省选拔赛常规赛本科组二等奖。
+- 2025 年温州医科大学第二十届大学生电子商务竞赛三等奖。
+
+以上均为团队项目奖项，不代表个人独立完成全部项目工作。
 
 ---
 
-## 技术栈概览
+## 能力与技术边界
 
-```
-AI 后端   Spring Boot · LangChain4j · FastAPI · Pydantic
-存储     MySQL · MyBatis · Flyway · Redis · SQLite · Alembic
-AI 边界  HMAC 签名 · 防重放 nonce · 不可变沙箱 · 可回放证据
-工程     ADR · 契约测试 · CI 门禁 · JSON 链路日志 · Micrometer · k6
-LLM     Ollama · OpenAI 兼容接口 · Qwen · Claude · GPT
-工具链   pytest · Maven · Docker Compose · Nginx · Git
-语言     Python · Java · TypeScript · JavaScript · SQL · PowerShell
-```
+- **产品/方案实践：** 场景与问题定义、需求拆解、功能流程设计、Agent 工作流方案、项目迭代推进。
+- **AI 协作：** 通过多轮需求沟通推动 AI Coding 实现、调整和迭代。
+- **领域理解：** 医疗健康信息化、健康管理与数字健康应用场景。
+- **已确认的编程基础：** Python 基础数据处理。
+
+项目中涉及 Java / Spring Boot / LangChain4j、Python / FastAPI、React / TypeScript、Docker 等技术，但代码由 AI 辅助实现；这些项目技术栈仅说明项目采用的技术，不作为本人独立编码能力或熟练度的证明。
 
 ---
+
+## 项目原则
+
+我更关注把真实场景转化为清晰的问题、可执行的需求和可验证的原型。对项目成果、测试数据和个人贡献保持边界：原型不等于生产系统，团队成果不等于个人独立完成，AI 辅助实现不包装为独立手写代码。
+
