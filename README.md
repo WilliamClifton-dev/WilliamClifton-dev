@@ -16,7 +16,7 @@
 
 - **[AgentLoom](https://github.com/WilliamClifton-dev/AgentLoom)** — Agent 工具调用治理原型（黑客松项目）。围绕调用身份、短时单次授权、防重放、参数约束、人工审批、隔离执行与可回放证据定义问题和方案。本人主导项目方向、需求与方案推进，代码由 AI 辅助实现。可查看[项目速览](https://github.com/WilliamClifton-dev/AgentLoom/blob/main/docs/portfolio-brief.zh-CN.md)和[公开 Demo](https://github.com/WilliamClifton-dev/AgentLoom/blob/main/docs/demo.html)。
 
-- **[HBTI Coach](https://github.com/WilliamClifton-dev/java-ai-langchain4j)** — 本人提出的 AI 体重管理产品项目。围绕探索性行为倾向评估、计划、每日记录、每周复盘与受限 AI 教练对话组织用户流程。本人主导产品方向、需求和方案迭代，代码由 AI 辅助实现。当前 React Web 端逐餐记录闭环已完成；微信小程序端完成了技术方案审计，尚未开始小程序编码。
+- **[HBTI Coach](https://github.com/WilliamClifton-dev/java-ai-langchain4j)** — 本人提出的 AI 体重管理产品项目。围绕探索性行为倾向评估、计划、每日记录、每周复盘与受限 AI 教练对话组织用户流程。本人主导产品方向、需求和方案迭代，代码由 AI 辅助实现。React Web 端逐餐记录闭环已完成；原生微信小程序已进入分阶段实现和本地模拟联调，部分页面与核心业务流程已有代码和自动化测试。真实微信 wx.login 换码、正式 HTTPS/合法域名、iOS/Android 真机和部署环境仍待验收。
 
 - **[Kimi GUI](https://github.com/WilliamClifton-dev/kimi-gui)** — 面向中文新手的 Kimi Code 桌面工作流实验。完成 MVP 与发布流程，并根据官方产品能力和现有工具的差异分析，决定暂停新增功能，保留验证结果与产品决策记录。
 
@@ -33,6 +33,7 @@
 - 2025 浙江省第十九届“挑战杯”大学生课外学术科技作品竞赛“人工智能+”专项赛银奖。
 - 2025 年第二十届浙江省大学生电子商务竞赛浙江省选拔赛常规赛本科组二等奖。
 - 2025 年温州医科大学第二十届大学生电子商务竞赛三等奖。
+- 2025 年中国移动杯·第一届浙江省大学生人工智能竞赛三等奖（证书团队名“肌营守望者”；该参赛作品以同一肌少症项目为基础，按赛事要求另行包装）。
 
 以上均为团队项目奖项，不代表个人独立完成全部项目工作。
 
